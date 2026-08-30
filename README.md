@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Golden Est Properties LLC — Website
 
 Static website. No build step, no dependencies. Open `index.html` and it runs.
@@ -84,3 +85,6 @@ Buy something like `goldenestproperties.com` (Cloudflare Registrar, Porkbun, and
 - [ ] Business email on your own domain (e.g. `info@goldenestproperties.com`) instead of Gmail
 - [ ] Confirm the footer disclaimer matches how you actually operate in PA
 - [ ] Test on your own phone
+=======
+# golden-est
+>>>>>>> 0a0cbf73d407ef6db1d6775647ad38d6afe9db3d
